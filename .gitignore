@@ -36,3 +36,6 @@ compare/results/
 
 # one-command reproduction outputs (python -m bench.reproduce)
 reproduce_out/
+
+# personal Claude Code notes for this machine (CLAUDE.md is the shared guide)
+CLAUDE.local.md
