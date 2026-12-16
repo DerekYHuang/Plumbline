@@ -48,6 +48,13 @@ reinventing it.
 > Status: v0.1. Baseline, profiler, checks, scoring and packaging are done (M0–M4); the
 > agent interface and repair loop (M5) are next.
 
+## 90-second demo
+
+**[Watch the demo (MP4, 1.9 MB)](docs/plumbline-demo.mp4)**: the problem, three real
+checks (`VALUE_CASE`, `VALUE_FORMAT`, `SCHEMA_COLUMN`), the scored results, and the
+one-command reproduction ending in 7/7 PASS. The demo has captions and no sound. Every
+terminal line in it is real output from v0.1.0.
+
 ## Quick start
 
 ```bash
